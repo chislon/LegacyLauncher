@@ -24,7 +24,6 @@
     android:versionName="@string/app_version" >
 
     <uses-sdk
-        android:maxSdkVersion="10"
         android:minSdkVersion="7"
         android:targetSdkVersion="10" />
 
